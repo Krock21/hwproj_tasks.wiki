@@ -12,12 +12,12 @@
 * в последующие три месяца: 5000
 * в первый год: 10000
 ## Ключевые требования:
-https://ibb.co/5GShFyL
+![](https://i.ibb.co/51WsmVp/critical-to-quality-tree-839v-T.png)
 ## Команда проекта:
 Product owner: Мосин Владислав  
 Scrum master: Селищев Виталий  
 ## Временные рамки
-![](https://i.ibb.co/51WsmVp/critical-to-quality-tree-839v-T.png)
+![](https://i.ibb.co/k1Q7JfD/Screenshot-from-2019-10-09-14-29-44.png)
 ## Бюджет проекта (в рублях)
 1. Фонд зарплат: 3 млн
 2. Аренда помещений и организация рабочего пространства: 1 млн
