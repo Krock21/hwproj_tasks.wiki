@@ -18,7 +18,7 @@
 ## Ключевые требования:
 ## Команда проекта:
 ## Временные рамки
-![](https://ibb.co/bJz0FZv)
+![](https://i.ibb.co/k1Q7JfD/Screenshot-from-2019-10-09-14-29-44.png)
 ## Бюджет проекта
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
