@@ -15,11 +15,15 @@
 
 # Transfer Helper
 ## Цель проекта:
+Виталий презентация мб
 ## Ключевые требования:
+Виталий диаграмма мб https://www.lucidchart.com/invitations/accept/c5f002aa-b972-4ee1-84f9-523bee4906b9
 ## Команда проекта:
+Виталий
 ## Временные рамки
 ![](https://i.ibb.co/k1Q7JfD/Screenshot-from-2019-10-09-14-29-44.png)
 ## Бюджет проекта
+Виталий
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
 2. https://github.com/vladmosin/Transfer-helper
