@@ -29,4 +29,4 @@ Scrum master: Селищев Виталий
 ## Основные информационные ресурсы:
 1. https://www.pivotaltracker.com/n/projects/2400426
 2. https://github.com/vladmosin/Transfer-helper
-3. None, Есть презентация первая: https://docs.google.com/presentation/d/16rKgfonGH6edeQKj_IPR4y5bECmJoRniBDj2kSpo4x8/edit
+3. https://docs.google.com/presentation/d/16rKgfonGH6edeQKj_IPR4y5bECmJoRniBDj2kSpo4x8/edit
